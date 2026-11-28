@@ -10,9 +10,9 @@
     "type": "github",
     "owner": "red-oxide",
     "repo": "devfmt",
-    "rev": "cc00de59e32642f43510ac1f31ce8169cee4544e",
-    "narHash": "sha256-rnoUuzo9o5V+arFWNK0yQFuASwozFkEJxlhc/G0cTBs=",
-    "lastModified": 1795789330,
+    "rev": "664022d4a28d7d76908bdf260917b07562a014e6",
+    "narHash": "sha256-Et7veXW2GzMahrjEmwdfOUfJSmifFZ1wS9sMXoPR384=",
+    "lastModified": 1795867951,
     "public": true
   },
   "fasteners": {
@@ -30,20 +30,24 @@
     "type": "github",
     "owner": "eblanshey",
     "repo": "HistoryWorkbench",
-    "rev": "31128be816cc988569fede7c6b95299391e3ef02",
-    "narHash": "sha256-kNUjmeaWRuo6n96Pt7mcUpISlpvVucgo47UJk7noq3I=",
-    "lastModified": 1781022757,
+    "rev": "eba533b230e34a7803f99ec7e429f500c0fe4246",
+    "narHash": "sha256-Vi0LQMlr8Yrkebj2FJNJJAEiaoOpEDUTHRdp8k4ueLo=",
+    "lastModified": 1791658652,
+    "archive": {
+      "hash": "sha256-zX5Oe/+ARrDliInc4llN+KBTZEiK5468HVhvq0Qdnmg=",
+      "outHash": "sha256-RyDc52c9QALiYGdnoAmNaJS7GqE7yhqHtIe5JFtf+2Q="
+    },
     "public": true,
-    "tag": "v0.1.0",
-    "version": "0.1.0"
+    "tag": "v0.3.0",
+    "version": "0.3.0"
   },
   "nixpkgs": {
     "type": "github",
     "owner": "NixOS",
     "repo": "nixpkgs",
-    "rev": "58d0d3e9d527ca7263be6a45d1f86eacdc700dab",
-    "narHash": "sha256-fD1nLSQM8tFob51/thCOr49JIAIjoqybAY27/+hwZQI=",
-    "lastModified": 1795546490,
+    "rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
+    "narHash": "sha256-lyvlcjA/bJySrgwKiEoIYFNkDJM6aOck6/9gGRm9He4=",
+    "lastModified": 1795761588,
     "public": true
   },
   "sheet-metal": {

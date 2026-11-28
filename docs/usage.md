@@ -33,7 +33,7 @@ Import the module directly into your NixOS system configuration:
 ## Configuration Options
 
 | Option | Type | Default | Description |
-| ----------------------------------- | ------------------- | ------------- | --------------------------------------------------------------------------------------------------- |
+| ----------------------------------- | ------------------- | ------------- | ------------------------------------------------------------------------------------------------------------- |
 | `programs.freecad.enable` | boolean | `false` | Enable customized FreeCAD installation wrapper. |
 | `programs.freecad.plugins.<name>` | boolean | `false` | Enable custom upstream plugin workbench (generated for each pin in the `plugins` group of `.tack/pins.toml`). |
 | `programs.freecad.userCfg` | null or path | `null` | Path to a baseline `user.cfg` XML template file injected via launcher wrapper. |
