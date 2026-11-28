@@ -23,11 +23,22 @@
 
       perSystem =
         {
+          config,
           pkgs,
+          system,
           ...
         }:
         {
           packages.default = pkgs.freecad;
+
+          # devfmt's default shell plus tack, for `just update`.
+          devShells.default = pkgs.mkShellNoCC {
+            packages = [
+              config.treefmt.build.wrapper
+              pkgs.just
+              inputs.tack.packages.${system}.tack
+            ];
+          };
         };
     };
 }
