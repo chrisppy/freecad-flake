@@ -26,9 +26,14 @@ jobs:
         uses: cachix/install-nix-action@v31
         with:
           github_access_token: ${{ secrets.GITHUB_TOKEN }}
-          extra_nix_config: |
-            extra-substituters = https://cache.manic.systems
-            extra-trusted-public-keys = cache.manic.systems-1:s6OZanN8Us8vRi0jVivP3qlMn0cYHBjBALKrNe5nH8s=
+
+      # tack comes from our own cache: the first run builds it and pushes it
+      # to red-oxide, later runs pull it from there.
+      - name: Set up Cachix
+        uses: cachix/cachix-action@v16
+        with:
+          name: red-oxide
+          authToken: ${{ secrets.CACHIX_AUTH_TOKEN }}
 
       - name: Update pins
         id: update
