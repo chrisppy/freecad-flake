@@ -4,7 +4,8 @@
     "fasteners": "github:shaise/FreeCAD_FastenersWB",
     "history": "github:eblanshey/HistoryWorkbench",
     "nixpkgs": "github:NixOS/nixpkgs/nixos-unstable",
-    "sheet-metal": "github:shaise/FreeCAD_SheetMetal"
+    "sheet-metal": "github:shaise/FreeCAD_SheetMetal",
+    "tack": "github:manic-systems/tack"
   },
   "devfmt": {
     "type": "github",
@@ -60,5 +61,14 @@
     "public": true,
     "tag": "V0.8.29-beta",
     "version": "0.8.29"
+  },
+  "tack": {
+    "type": "github",
+    "owner": "manic-systems",
+    "repo": "tack",
+    "rev": "673997981720feebb3870645932b6cfe6657db9f",
+    "narHash": "sha256-iRVnAKvQh5vC76QppovlxTklJf98EA+GYEY91loasy4=",
+    "lastModified": 1795748364,
+    "public": true
   }
 }

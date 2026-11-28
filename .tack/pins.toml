@@ -26,3 +26,8 @@ url  = "github:eblanshey/HistoryWorkbench"
 tag  = "V{version}-beta"
 type = "fetch"
 url  = "github:shaise/FreeCAD_SheetMetal"
+
+# The `tack` CLI, for the dev shell (`just update` runs it from there).
+[inputs.tack]
+follows = { nixpkgs = "nixpkgs" }
+url     = "github:manic-systems/tack"

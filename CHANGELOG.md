@@ -8,6 +8,15 @@ Unreleased. Routine flake input updates and formatting commits are left out.
 
 ## Unreleased
 
+### 2026-11-28
+
+#### Changed
+
+- `just update` runs tack from a dev shell (devfmt's plus tack), where it is a
+  tack pin, instead of `nix run github:manic-systems/tack/v2.0.0`. That no
+  longer asks to trust tack's `extra-substituters`, and the version moves with
+  the other pins.
+
 ### 2026-11-27
 
 #### Changed
