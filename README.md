@@ -24,7 +24,7 @@ system with dynamic plugin discovery and XML configuration injection.
 - **Pinned with [tack](https://github.com/manic-systems/tack)**: nixpkgs, devfmt
   and the plugins are pinned in `.tack/` instead of flake inputs, so the flake
   has no inputs and no `flake.lock`. Plugins follow upstream's newest versioned
-  release tag, and a daily workflow opens a PR when any pin moves.
+  release tag, and a daily workflow commits the new lock when any pin moves.
 
 ## Updating pins
 
