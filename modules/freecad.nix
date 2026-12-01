@@ -23,7 +23,9 @@ let
 
   # cfgMode "merge"/"overwrite": a launcher step that applies one file on
   # every start ("seed" leaves this to pkgs.freecad.customize instead).
-  mergeCfg = import ../lib/merge-cfg.nix { inherit pkgs; };
+  mergeCfg = pkgs.writeScript "freecad-merge-cfg" (
+    "#!${pkgs.python3.interpreter}\n" + builtins.readFile ../lib/merge-cfg.py
+  );
   applyCfg =
     name: v:
     let
@@ -118,12 +120,12 @@ in
     # Escape Hatch Parameters
     pythons = mkOption {
       type = types.listOf types.unspecified;
-      default = null;
+      default = [ ];
       description = "Python extensions package mappings.";
     };
     makeWrapperFlags = mkOption {
       type = types.listOf types.str;
-      default = null;
+      default = [ ];
     };
 
     package = mkOption {
@@ -144,7 +146,7 @@ in
         name = "freecad-custom";
         inherit (cfg) pythons;
         makeWrapperFlags =
-          (if cfg.makeWrapperFlags == null then [ ] else cfg.makeWrapperFlags)
+          cfg.makeWrapperFlags
           ++ lib.optionals (!seeding) (applyCfg "user" cfg.userCfg ++ applyCfg "system" cfg.systemCfg);
         userCfg = if seeding then cfgFile "user" cfg.userCfg else null;
         systemCfg = if seeding then cfgFile "system" cfg.systemCfg else null;

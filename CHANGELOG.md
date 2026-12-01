@@ -12,8 +12,8 @@ Unreleased. Routine flake input updates and formatting commits are left out.
 
 #### Fixed
 
-- Leaving `makeWrapperFlags` unset no longer passes `null` to
-  `pkgs.freecad.customize`.
+- `pythons` and `makeWrapperFlags` default to `[ ]` instead of `null`, which
+  their list types rejected, so leaving either unset failed evaluation.
 
 #### Added
 

@@ -37,6 +37,9 @@
 
           checks.cfg = import ./lib/cfg-test.nix { inherit pkgs; };
 
+          # lib/merge-cfg.py, the launcher's cfgMode = "merge" step.
+          treefmt.devfmt.python.enable = true;
+
           # devfmt's default shell plus tack, for `just update`.
           devShells.default = pkgs.mkShellNoCC {
             packages = [

@@ -11,9 +11,9 @@
     "type": "github",
     "owner": "red-oxide",
     "repo": "devfmt",
-    "rev": "12af2b76a3b3544e4abc48dfb03c07e9cae5d617",
-    "narHash": "sha256-nP3D4mHUvJfePvEK65LppgVx82mGQzSWoNrlFXCHijw=",
-    "lastModified": 1796140449,
+    "rev": "ad273b30623e2b1cdd9a4c0408f4d5cbf7037979",
+    "narHash": "sha256-SuOZEs9bJIPIeMp5a6WQRtVjCkOY2jCGjLliYefompw=",
+    "lastModified": 1796156251,
     "public": true
   },
   "fasteners": {
