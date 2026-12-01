@@ -11,21 +11,25 @@
     "type": "github",
     "owner": "red-oxide",
     "repo": "devfmt",
-    "rev": "664022d4a28d7d76908bdf260917b07562a014e6",
-    "narHash": "sha256-Et7veXW2GzMahrjEmwdfOUfJSmifFZ1wS9sMXoPR384=",
-    "lastModified": 1795867951,
+    "rev": "12af2b76a3b3544e4abc48dfb03c07e9cae5d617",
+    "narHash": "sha256-nP3D4mHUvJfePvEK65LppgVx82mGQzSWoNrlFXCHijw=",
+    "lastModified": 1796140449,
     "public": true
   },
   "fasteners": {
     "type": "github",
     "owner": "shaise",
     "repo": "FreeCAD_FastenersWB",
-    "rev": "f4eb7bb028b96a7235751fe91771f71f9024e94e",
-    "narHash": "sha256-j/AyL+dgYUy3pa0Hw8dKns/htLk6AAmY3Q8Hh7qryz4=",
-    "lastModified": 1795603587,
+    "rev": "8fd87fcd4821d7d5082061b8c2f65ebc4ee7985b",
+    "narHash": "sha256-3gq6AMNf7iPk6LdX7QXROSWlHlfr6SYoovg0xTcLZg0=",
+    "lastModified": 1795942761,
+    "archive": {
+      "hash": "sha256-lIKP3N+LtzaBu7H3/3sffGbpF23BpXt83NhWOQVnEa0=",
+      "outHash": "sha256-F88m/Ce/5M3WgaVJApal0kLcR9RziCbRgRJ2FNN0VYY="
+    },
     "public": true,
-    "tag": "V0.6.02-beta",
-    "version": "0.6.02"
+    "tag": "V0.6.03-beta",
+    "version": "0.6.03"
   },
   "history": {
     "type": "github",
@@ -46,29 +50,33 @@
     "type": "github",
     "owner": "NixOS",
     "repo": "nixpkgs",
-    "rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
-    "narHash": "sha256-lyvlcjA/bJySrgwKiEoIYFNkDJM6aOck6/9gGRm9He4=",
-    "lastModified": 1795761588,
+    "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+    "narHash": "sha256-OKvZpNQnLc24N/vuklyiHDYmFT4ZQRb5b3Rovh1/Hkg=",
+    "lastModified": 1795911899,
     "public": true
   },
   "sheet-metal": {
     "type": "github",
     "owner": "shaise",
     "repo": "FreeCAD_SheetMetal",
-    "rev": "6c40458ddf880bfa16ff4fec7c05bf53709afcb3",
-    "narHash": "sha256-WZJ3Au6y4RNkvG2/ZqBlWW56Sq2OD7yiFucO8M2x7f0=",
-    "lastModified": 1795678048,
+    "rev": "fdb37c35780a9544238ad12448953fc1098a48d7",
+    "narHash": "sha256-S925j5/pP379Jot8EoZmX8gt8gIuPay/sK4eCn7LosY=",
+    "lastModified": 1795944844,
+    "archive": {
+      "hash": "sha256-n18RFr2H82KdsQnytgOh7l61oPdsar+tnx28fOhduv8=",
+      "outHash": "sha256-PxqX69DU1asaLmZyqelQ37Abb8CitJKDqzclSc+OJYE="
+    },
     "public": true,
-    "tag": "V0.8.29-beta",
-    "version": "0.8.29"
+    "tag": "V0.8.30-beta",
+    "version": "0.8.30"
   },
   "tack": {
     "type": "github",
     "owner": "manic-systems",
     "repo": "tack",
-    "rev": "673997981720feebb3870645932b6cfe6657db9f",
-    "narHash": "sha256-iRVnAKvQh5vC76QppovlxTklJf98EA+GYEY91loasy4=",
-    "lastModified": 1795748364,
+    "rev": "cf30607239a0d731da1dae82926d39bc5d210c60",
+    "narHash": "sha256-X7VJW0G+I2L3glAcbgDkzPgXSOMZ2KXo1Rdnm/w3ETk=",
+    "lastModified": 1796066984,
     "public": true
   }
 }
