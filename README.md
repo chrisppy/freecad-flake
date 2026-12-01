@@ -12,8 +12,9 @@ system with dynamic plugin discovery and XML configuration injection.
   `history`) becomes a boolean toggle option, generated with `lib.genAttrs`.
   Pins are fetched lazily, so only enabled plugins are downloaded.
 
-- **XML Configuration Ingestion**: Inject custom baseline `user.cfg` and global
-  `system.cfg` XML files directly through the launcher wrapper.
+- **Configuration in Nix**: Seed `user.cfg` and `system.cfg` from Nix
+  attrsets (or existing `.cfg` files); see
+  [Configuration files](./docs/usage.md#configuration-files).
 
 - **Custom FreeCAD Wrapper**: Utilizes `pkgs.freecad.customize` to produce a
   customized FreeCAD derivation (`programs.freecad.package`).
