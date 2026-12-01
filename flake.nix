@@ -19,7 +19,11 @@
         };
     in
     inputs.devfmt.lib.mkFlake { inherit inputs; } {
-      flake.flakeModules.default = ./modules/freecad.nix;
+      flake = {
+        flakeModules.default = ./modules/freecad.nix;
+        # toCfg renders an attrset as a FreeCAD .cfg; uint marks FCUInt values.
+        lib = import ./lib/cfg.nix { inherit (inputs.nixpkgs) lib; };
+      };
 
       perSystem =
         {
@@ -30,6 +34,8 @@
         }:
         {
           packages.default = pkgs.freecad;
+
+          checks.cfg = import ./lib/cfg-test.nix { inherit pkgs; };
 
           # devfmt's default shell plus tack, for `just update`.
           devShells.default = pkgs.mkShellNoCC {

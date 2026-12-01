@@ -8,6 +8,16 @@ Unreleased. Routine flake input updates and formatting commits are left out.
 
 ## Unreleased
 
+### 2026-12-01
+
+#### Added
+
+- `programs.freecad.userCfg` and `systemCfg` also take a Nix attrset, rendered
+  to FreeCAD's parameter XML (groups, `FCBool`, `FCInt`, `FCFloat`, `FCText`,
+  and `FCUInt` through `lib.uint`). Attrsets from several modules merge.
+- `lib.toCfg` and `lib.uint` flake outputs, and a `checks.cfg` test for the
+  renderer.
+
 ### 2026-11-28
 
 #### Changed
