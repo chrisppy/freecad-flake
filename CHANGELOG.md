@@ -10,11 +10,20 @@ Unreleased. Routine flake input updates and formatting commits are left out.
 
 ### 2026-12-01
 
+#### Fixed
+
+- Leaving `makeWrapperFlags` unset no longer passes `null` to
+  `pkgs.freecad.customize`.
+
 #### Added
 
 - `programs.freecad.userCfg` and `systemCfg` also take a Nix attrset, rendered
   to FreeCAD's parameter XML (groups, `FCBool`, `FCInt`, `FCFloat`, `FCText`,
   and `FCUInt` through `lib.uint`). Attrsets from several modules merge.
+- `programs.freecad.cfgMode`: `seed` (default, the old behavior) copies the
+  files only when missing; `merge` writes the values set in Nix into the
+  existing files on every launch and keeps everything else; `overwrite`
+  replaces them on every launch.
 - `lib.toCfg` and `lib.uint` flake outputs, and a `checks.cfg` test for the
   renderer.
 

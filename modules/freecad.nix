@@ -21,6 +21,30 @@ let
   cfgFile =
     name: v: if builtins.isAttrs v then pkgs.writeText "freecad-${name}.cfg" (cfgLib.toCfg v) else v;
 
+  # cfgMode "merge"/"overwrite": a launcher step that applies one file on
+  # every start ("seed" leaves this to pkgs.freecad.customize instead).
+  mergeCfg = import ../lib/merge-cfg.nix { inherit pkgs; };
+  applyCfg =
+    name: v:
+    let
+      src = cfgFile name v;
+      dst = ''"$HOME/.config/FreeCAD/${name}.cfg"'';
+      script = pkgs.writeShellScript "freecad-${cfg.cfgMode}-${name}-cfg" (
+        if cfg.cfgMode == "merge" then
+          "${mergeCfg} ${src} ${dst}"
+        else
+          ''
+            mkdir -p "$HOME/.config/FreeCAD"
+            cp -f --no-preserve=mode,ownership ${src} ${dst}
+          ''
+      );
+    in
+    lib.optionals (v != null) [
+      "--run"
+      "${script}"
+    ];
+  seeding = cfg.cfgMode == "seed";
+
   # Plugins are the tack pins in the `plugins` group of ../.tack/pins.toml.
   # Pins are fetched lazily, so only enabled plugins are downloaded.
   pins = import ../.tack;
@@ -71,6 +95,25 @@ in
       default = null;
       description = "Seed for system.cfg, in the same forms as `userCfg`.";
     };
+    cfgMode = mkOption {
+      type = types.enum [
+        "seed"
+        "merge"
+        "overwrite"
+      ];
+      default = "seed";
+      description = ''
+        How userCfg and systemCfg reach ~/.config/FreeCAD:
+        - seed: copied once, only when the file doesn't exist yet; FreeCAD
+          owns it from then on.
+        - merge: on every launch, each value they set is written into the
+          existing file; everything else in it (recent files, window layout,
+          other preferences) is kept. Changes made in FreeCAD to those values
+          are reset at the next launch.
+        - overwrite: on every launch, the file is replaced, so anything not
+          set here goes back to FreeCAD's default.
+      '';
+    };
 
     # Escape Hatch Parameters
     pythons = mkOption {
@@ -100,9 +143,11 @@ in
       pkgs.freecad.customize {
         name = "freecad-custom";
         inherit (cfg) pythons;
-        inherit (cfg) makeWrapperFlags;
-        userCfg = cfgFile "user" cfg.userCfg;
-        systemCfg = cfgFile "system" cfg.systemCfg;
+        makeWrapperFlags =
+          (if cfg.makeWrapperFlags == null then [ ] else cfg.makeWrapperFlags)
+          ++ lib.optionals (!seeding) (applyCfg "user" cfg.userCfg ++ applyCfg "system" cfg.systemCfg);
+        userCfg = if seeding then cfgFile "user" cfg.userCfg else null;
+        systemCfg = if seeding then cfgFile "system" cfg.systemCfg else null;
 
         # Merge manual items with programmatically enabled upstream plugin hashes
         modules = enabledPluginPackages;
