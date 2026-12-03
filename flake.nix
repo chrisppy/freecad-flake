@@ -33,7 +33,7 @@
           ...
         }:
         {
-          packages.default = pkgs.freecad;
+          packages.default = import ./packages/freecad.nix { inherit pkgs; };
 
           checks.cfg = import ./lib/cfg-test.nix { inherit pkgs; };
 

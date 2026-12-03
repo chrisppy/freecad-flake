@@ -22,7 +22,7 @@ let
     name: v: if builtins.isAttrs v then pkgs.writeText "freecad-${name}.cfg" (cfgLib.toCfg v) else v;
 
   # cfgMode "merge"/"overwrite": a launcher step that applies one file on
-  # every start ("seed" leaves this to pkgs.freecad.customize instead).
+  # every start ("seed" leaves this to the wrapper's own userCfg instead).
   mergeCfg = pkgs.writeScript "freecad-merge-cfg" (
     "#!${pkgs.python3.interpreter}\n" + builtins.readFile ../lib/merge-cfg.py
   );
@@ -128,6 +128,17 @@ in
       default = [ ];
     };
 
+    basePackage = mkOption {
+      type = types.package;
+      default = import ../packages/freecad.nix { inherit pkgs; };
+      defaultText = lib.literalExpression "FreeCAD 26.3 (nixpkgs' package, overridden until nixpkgs ships 26.3)";
+      example = lib.literalExpression "pkgs.freecad";
+      description = ''
+        FreeCAD build to wrap. Must come from nixpkgs' FreeCAD package (it
+        needs `customize`); set `pkgs.freecad` to go back to nixpkgs' version.
+      '';
+    };
+
     package = mkOption {
       type = types.package;
       readOnly = true;
@@ -142,7 +153,7 @@ in
         selectedPlugins = lib.filterAttrs (name: _value: cfg.plugins.${name}) availablePlugins;
         enabledPluginPackages = builtins.attrValues selectedPlugins;
       in
-      pkgs.freecad.customize {
+      cfg.basePackage.customize {
         name = "freecad-custom";
         inherit (cfg) pythons;
         makeWrapperFlags =
