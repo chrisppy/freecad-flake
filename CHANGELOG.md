@@ -22,6 +22,9 @@ Unreleased. Routine flake input updates and formatting commits are left out.
 
 #### Added
 
+- A Check workflow (red-oxide/github-workflows' `check.yml`): `nix flake
+  check` on pull requests and master, now including a FreeCAD build
+  (`checks.freecad`). Master builds go to the red-oxide Cachix.
 - `programs.freecad.basePackage`, the FreeCAD build to wrap; set
   `pkgs.freecad` to stay on nixpkgs' version.
 
