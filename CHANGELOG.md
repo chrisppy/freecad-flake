@@ -16,7 +16,8 @@ Unreleased. Routine flake input updates and formatting commits are left out.
   until nixpkgs ships it (`packages/freecad.nix`). nixpkgs' PYTHONPATH patch
   is redone for 26.3 in `patches/`; its PySide 6.12 patch is already in 26.3.
   Adds 26.3's new build inputs (lark, Fontconfig, FreeType, HarfBuzz) and
-  builds against nixpkgs' Coin and pivy rather than FreeCAD's bundled forks.
+  builds against nixpkgs' Coin and pivy rather than FreeCAD's bundled forks,
+  without the unit tests (they now need a system GTest).
   Falls back to nixpkgs' package once it reaches 26.3.
 
 #### Added

@@ -38,5 +38,8 @@ else
       # default. Use nixpkgs' (same versions, 4.0.10 and 0.6.11) as 1.1.x did,
       # so only one Coin is loaded with nixpkgs' pivy on PYTHONPATH.
       (lib.cmakeBool "FREECAD_USE_EXTERNAL_COIN_PIVY" true)
+      # 26.3's unit tests need a system GTest (1.1.x bundled googletest).
+      # nixpkgs' package never runs them, so don't build them.
+      (lib.cmakeBool "ENABLE_DEVELOPER_TESTS" false)
     ];
   })
