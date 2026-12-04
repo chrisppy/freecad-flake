@@ -8,6 +8,26 @@ Unreleased. Routine flake input updates and formatting commits are left out.
 
 ## Unreleased
 
+### 2026-12-03
+
+#### Changed
+
+- FreeCAD 26.3 by default, built from nixpkgs' package with the 26.3 source
+  until nixpkgs ships it (`packages/freecad.nix`). nixpkgs' PYTHONPATH patch
+  is redone for 26.3 in `patches/`; its PySide 6.12 patch is already in 26.3.
+  Adds 26.3's new build inputs (lark, Fontconfig, FreeType, HarfBuzz) and
+  builds against nixpkgs' Coin and pivy rather than FreeCAD's bundled forks,
+  without the unit tests (they now need a system GTest).
+  Falls back to nixpkgs' package once it reaches 26.3.
+
+#### Added
+
+- A Check workflow (red-oxide/github-workflows' `check.yml`) that runs the
+  flake checks on pull requests and master, now including a FreeCAD build
+  (`checks.freecad`). Master builds go to the red-oxide Cachix.
+- `programs.freecad.basePackage`, the FreeCAD build to wrap; set
+  `pkgs.freecad` to stay on nixpkgs' version.
+
 ### 2026-12-01
 
 #### Fixed

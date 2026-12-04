@@ -33,9 +33,13 @@
           ...
         }:
         {
-          packages.default = pkgs.freecad;
+          packages.default = import ./packages/freecad.nix { inherit pkgs; };
 
-          checks.cfg = import ./lib/cfg-test.nix { inherit pkgs; };
+          checks = {
+            cfg = import ./lib/cfg-test.nix { inherit pkgs; };
+            # Builds FreeCAD itself, so a broken override fails CI here.
+            freecad = config.packages.default;
+          };
 
           # lib/merge-cfg.py, the launcher's cfgMode = "merge" step.
           treefmt.devfmt.python.enable = true;
