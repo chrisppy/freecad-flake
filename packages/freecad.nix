@@ -33,6 +33,22 @@ else
       pkgs.harfbuzz
     ];
 
+    # nixpkgs bakes its 1.1.x Python deps into the wrapper's PYTHONPATH.
+    # 26.3 also imports defusedxml at runtime (BIM, e.g. Column) and
+    # typing-extensions, both runtime Requires in upstream's Fedora spec.
+    qtWrapperArgs = old.qtWrapperArgs ++ [
+      "--prefix"
+      "PYTHONPATH"
+      ":"
+      (pkgs.python3Packages.makePythonPath (
+        with pkgs.python3Packages;
+        [
+          defusedxml
+          typing-extensions
+        ]
+      ))
+    ];
+
     cmakeFlags = old.cmakeFlags ++ [
       # 26.3 bundles FreeCAD's own Coin and pivy forks and builds them by
       # default. Use nixpkgs' (same versions, 4.0.10 and 0.6.11) as 1.1.x did,

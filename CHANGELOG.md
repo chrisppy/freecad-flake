@@ -8,6 +8,15 @@ Unreleased. Routine flake input updates and formatting commits are left out.
 
 ## Unreleased
 
+### 2026-12-15
+
+#### Fixed
+
+- FreeCAD 26.3's BIM tools (Column, for one) failing with "No module named
+  defusedxml". nixpkgs' wrapper only puts its 1.1.x Python deps on
+  PYTHONPATH, so the 26.3 override now adds defusedxml and typing-extensions,
+  which upstream lists as runtime requirements.
+
 ### 2026-12-03
 
 #### Changed
