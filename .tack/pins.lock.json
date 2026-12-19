@@ -20,16 +20,16 @@
     "type": "github",
     "owner": "shaise",
     "repo": "FreeCAD_FastenersWB",
-    "rev": "f11965c1b800790f458609f241ebba6f61848827",
-    "narHash": "sha256-1gnABbkT0n+CVqfIxWfG4tEJbguHX75/4jGnqRcHvAs=",
-    "lastModified": 1797142621,
+    "rev": "52aaba4b4464c77fab8b6db7cfd9c326ce23082d",
+    "narHash": "sha256-kdVUCtNvXYFufrXJXh3ZS2Yuzv64iNaMg4zaEgurq+A=",
+    "lastModified": 1797604601,
     "archive": {
-      "hash": "sha256-MFfVzcmUSLFPi35B89HnT0kJbARgCvdZlipqta35kgM=",
-      "outHash": "sha256-eITFSjM9SIpRPM5Od1oaoe3vAbjV9y/ZFylV+urttPg="
+      "hash": "sha256-ewhGa213fnr6rcvyf7wfl74yNkDDExbyNSZYUMu1Cm8=",
+      "outHash": "sha256-e3G4d9Aa5iW8KfX3pPdUSkOFWu6kjfPLSRRCLYMwX8Q="
     },
     "public": true,
-    "tag": "V0.6.05-beta",
-    "version": "0.6.05"
+    "tag": "V0.6.06-beta",
+    "version": "0.6.06"
   },
   "history": {
     "type": "github",
