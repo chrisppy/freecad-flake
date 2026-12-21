@@ -11,25 +11,25 @@
     "type": "github",
     "owner": "red-oxide",
     "repo": "devfmt",
-    "rev": "dfc5d3e768127827baaf10b807c28f720a260c18",
-    "narHash": "sha256-LyZnJ8MnDHMgJvSI807sXH02huXcaPQMPc6Fs5hFTnU=",
-    "lastModified": 1797680934,
+    "rev": "921c7886e10950f6ace44a7bc05f905a53cc8741",
+    "narHash": "sha256-HGo2ITKXhU8CaOs/J8ybMNzPcH3eh1MnhvmU7LVbs18=",
+    "lastModified": 1797830212,
     "public": true
   },
   "fasteners": {
     "type": "github",
     "owner": "shaise",
     "repo": "FreeCAD_FastenersWB",
-    "rev": "f98c5d6baa57ecfd5d06b70480ef98cb0bc76331",
-    "narHash": "sha256-bu07TowgF/ru7BUBSa7Dp1Ybx7IpT54Bd89TD1z39cU=",
-    "lastModified": 1797696038,
+    "rev": "1bf77f734d1b2caf7b78987c18bdf0f2da6df360",
+    "narHash": "sha256-89fMVkxVIpDhxs2bFwonnvzRxMu7qtTMAFgfNNakC+M=",
+    "lastModified": 1797775367,
     "archive": {
-      "hash": "sha256-hI3Chd9/6hYoItqr3q+OOqs/vjiK8oI4yHWcTOj03Gw=",
-      "outHash": "sha256-A8p7cUFY6WyfiTTBzRoUd9h6IDREW+Xk1kP/2AZ0amg="
+      "hash": "sha256-cX1U8cUiB6ZEBlyI7mBmdm4M43SNJ9KTmOVZ7WOVSTc=",
+      "outHash": "sha256-qhEPaDzyBFzoLxaAT3jgBHjSqR21eokII7Te2Pqormw="
     },
     "public": true,
-    "tag": "V0.6.07-beta",
-    "version": "0.6.07"
+    "tag": "V0.6.08-beta",
+    "version": "0.6.08"
   },
   "history": {
     "type": "github",
@@ -74,9 +74,9 @@
     "type": "github",
     "owner": "manic-systems",
     "repo": "tack",
-    "rev": "c1b75483b4dee11764b2e0afbd356c433926ce61",
-    "narHash": "sha256-0/hW7AIoKrs6n0FARvUkYEjOtp2aiK3hzg6ONbPn66k=",
-    "lastModified": 1797469642,
+    "rev": "9c920dc8906f9601065ee43f28672a4c16635b70",
+    "narHash": "sha256-U/CPLXRS5vsNLKGJz1OxwtF5lL1FtoL8Z7S4/agvSRU=",
+    "lastModified": 1797781091,
     "public": true
   }
 }
