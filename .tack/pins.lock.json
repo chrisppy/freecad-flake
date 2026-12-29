@@ -20,16 +20,16 @@
     "type": "github",
     "owner": "shaise",
     "repo": "FreeCAD_FastenersWB",
-    "rev": "1bf77f734d1b2caf7b78987c18bdf0f2da6df360",
-    "narHash": "sha256-89fMVkxVIpDhxs2bFwonnvzRxMu7qtTMAFgfNNakC+M=",
-    "lastModified": 1797775367,
+    "rev": "7e48c4e33ca441f99793f22a074e32de0906a168",
+    "narHash": "sha256-mEdNbQFwy8k0ixvrKIbPAmF2c0VS550A7rnKtaz7xPs=",
+    "lastModified": 1798468233,
     "archive": {
-      "hash": "sha256-cX1U8cUiB6ZEBlyI7mBmdm4M43SNJ9KTmOVZ7WOVSTc=",
-      "outHash": "sha256-qhEPaDzyBFzoLxaAT3jgBHjSqR21eokII7Te2Pqormw="
+      "hash": "sha256-psCQMEq4vyaZD8eR1e6rT8HZZ0mZ1kvCpQRgH2IhmZA=",
+      "outHash": "sha256-pSjFcMV+GSaWnXNuxTQOO6RRWte0kG7aJCMB2VdeHjE="
     },
     "public": true,
-    "tag": "V0.6.08-beta",
-    "version": "0.6.08"
+    "tag": "V0.6.10-beta",
+    "version": "0.6.10"
   },
   "history": {
     "type": "github",
@@ -59,16 +59,16 @@
     "type": "github",
     "owner": "shaise",
     "repo": "FreeCAD_SheetMetal",
-    "rev": "e0812b201dc81dee76a996b84108f50b6c9c9eb1",
-    "narHash": "sha256-hRvBwCRpmSV0aR4ycjUJBhfbSJT8BpoPAANLpGOceuk=",
-    "lastModified": 1798141003,
+    "rev": "849de13434e99efc316b16469c8b320872c1281e",
+    "narHash": "sha256-Zcd+G2sVcjrP6v1DHUg5HyaB8Vh4ahYmS3Injp4Oa0M=",
+    "lastModified": 1798531451,
     "archive": {
-      "hash": "sha256-3XoSoUPt7GGX3rZNF8MIhfJ0iUNBg9XVzttYfwdtq+I=",
-      "outHash": "sha256-Yc7pSQhFa/lVBDDVU4TxudQ6jXgZkHawjf9muEq+e8A="
+      "hash": "sha256-vUayMZc7/N7wvX2UlfXW74mL2rCqTGMEeaPggsU7VTE=",
+      "outHash": "sha256-j7REmgfCatx3WRE4XbXu0mXpOx4XQucUxsAWsj/QLac="
     },
     "public": true,
-    "tag": "V0.8.31-beta",
-    "version": "0.8.31"
+    "tag": "V0.8.32-beta",
+    "version": "0.8.32"
   },
   "tack": {
     "type": "github",
